@@ -1,8 +1,16 @@
 # Enhancement of Employee experience through AI copilot
 
+## Table of Contents
+- [Overview and Origin](#overview-and-origin)
+- [Business Activities](#business-activities)
+- [Landscape](#landscape)
+- [Results](#results)
+- [Recommendations](#recommendations)
+- [References](#references)
+
 ## Overview and Origin
 
-* Moveworks is an American company headquartered in Mountain View, California developed AI platform to automate workplace request resolution. It was incorporated in 2016 with the mission to enhancement organization employee experience through AI.
+* Moveworks is an American company headquartered in Mountain View, California developed AI platform to automate workplace request resolution. It was incorporated in 2016 with the mission to enhance the organization's employee experience through AI.
 
 * The founders of Moveworks are
     - Jiang Chen
@@ -14,9 +22,9 @@
 
     - Moveworks realized the potential of AI powered chatbot in resolving help desk tickets without human intervention.
     - Moveworks developed AI platform using Natural Language Processing, Natural Language Understanding, probabilistic Machine Learning. 
-    - Movework integrated its AI platform with other organization systems like HR, ServiceNow, Slack, Microsoft Team. 
+    - Moveworks integrated its AI platform with other organization systems like HR, ServiceNow, Slack, Microsoft Teams.
     
-    When end user within organization submits work requests through Movework chatbot, chatbot caters user requests using AI platform and other systems integration, without human intervention. Thus, Moveworks helps in faster resolution of user requests and thus improving efficiency.
+    When an end user within the organization submits work requests through Moveworks chatbot, chatbot caters user requests using AI platform and other systems integration, without human intervention. Thus, Moveworks helps in faster resolution of user requests and thus improving efficiency.
 
 * Moveworks has raised $315 million in funding at $2.1 billion valuation. The investors include Tiger Global, Alkeon Capital, Bain Capital, Iconiq, Kleiner Perkins, Sapphire Ventures and Lightspeed.
 
@@ -60,7 +68,7 @@
 
 ## Results
 
-* Moveworks provides a cloud-based AI platform that solves IT provisional issues, company policy queries. It integrates with other organization systems like HR, ServiceNow, Slack etc. to expediate issue resolution process. This helps organization employees, especially remote, to resolve their helpdesk issues with minimal guidance and efforts thus increasing their productivity.
+* Moveworks provides a cloud-based AI platform that solves IT provisional issues, company policy queries. It integrates with other organization systems like HR, ServiceNow, Slack etc. to expedite issue resolution process. This helps organization employees, especially remote, to resolve their helpdesk issues with minimal guidance and efforts thus increasing their productivity.
 
 * As per www.prnewswire.com, Moveworks has seen a 700% increase in active users and a 500% increase in issue resolution.
 
