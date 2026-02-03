@@ -1,8 +1,16 @@
 # Enhancement of Employee experience through AI copilot
 
+## Table of Contents
+- [Overview and Origin](#overview-and-origin)
+- [Business Activities](#business-activities)
+- [Landscape](#landscape)
+- [Results](#results)
+- [Recommendations](#recommendations)
+- [References](#references)
+
 ## Overview and Origin
 
-* Moveworks is an American company headquartered in Mountain View, California developed AI platform to automate workplace request resolution. It was incorporated in 2016 with the mission to enhancement organization employee experience through AI.
+* Moveworks is an American company headquartered in Mountain View, California developed an AI platform to automate workplace request resolution. It was incorporated in 2016 with the mission to enhance the organization's employee experience through AI.
 
 * The founders of Moveworks are
     - Jiang Chen
@@ -14,9 +22,9 @@
 
     - Moveworks realized the potential of AI powered chatbot in resolving help desk tickets without human intervention.
     - Moveworks developed AI platform using Natural Language Processing, Natural Language Understanding, probabilistic Machine Learning. 
-    - Movework integrated its AI platform with other organization systems like HR, ServiceNow, Slack, Microsoft Team. 
+    - Moveworks integrated its AI platform with other organization systems like HR, ServiceNow, Slack, Microsoft Teams.
     
-    When end user within organization submits work requests through Movework chatbot, chatbot caters user requests using AI platform and other systems integration, without human intervention. Thus, Moveworks helps in faster resolution of user requests and thus improving efficiency.
+    When end user within organization submits work requests through Moveworks chatbot, chatbot caters user requests using AI platform and other systems integration, without human intervention. Thus, Moveworks helps in faster resolution of user requests and thus improving efficiency.
 
 * Moveworks has raised $315 million in funding at $2.1 billion valuation. The investors include Tiger Global, Alkeon Capital, Bain Capital, Iconiq, Kleiner Perkins, Sapphire Ventures and Lightspeed.
 
@@ -35,7 +43,7 @@
     - However, by using new methods like natural language understanding (NLU), conversational AI, and semantic search, Moveworks has automated the entire process end-to-end. 
 
     - Employees simply describe what they need to Moveworks on their favorite enterprise messaging tool — such as Microsoft Teams and Slack — to get help in seconds.
-    - Moveworks allowed the remote users to order hardware for the home office, keep pace with changing company policies, clarify healthcare benefits, and much more, all without having to leave Teams or Slack.Thus, remote employees rely on Moveworks platform to stay productive.
+    - Moveworks allowed the remote users to order hardware for the home office, keep pace with changing company policies, clarify healthcare benefits, and much more, all without having to leave Teams or Slack. Thus, remote employees rely on Moveworks platform to stay productive.
 
 * Moveworks provides AI platform that allows the remote user to resolve IT/company policy issues through collaboration tools like Slack or Teams. 
 
@@ -62,7 +70,7 @@
 
 * Moveworks provides a cloud-based AI platform that solves IT provisional issues, company policy queries. It integrates with other organization systems like HR, ServiceNow, Slack etc. to expediate issue resolution process. This helps organization employees, especially remote, to resolve their helpdesk issues with minimal guidance and efforts thus increasing their productivity.
 
-* As per www.prnewswire.com, Moveworks has seen a 700% increase in active users and a 500% increase in issue resolution.
+* As per [PR Newswire][3], Moveworks has seen a 700% increase in active users and a 500% increase in issue resolution.
 
 *  Moveworks is the leading AI copilot for the enterprise. It empowers the workforce to search and take action across all business systems through natural language. Moveworks copilot enables users to search information, take action, automate tasks, and generate factually accurate content with generative AI. Companies such as Databricks, Broadcom, Hearst, and Toyota North America leverage Moveworks' out-of-the-box solutions and intuitive developer tools to automate L1 support, enhance the employee experience, and accelerate business transformation
 
@@ -70,7 +78,7 @@
 
 * Moveworks should also provide Software-as-a-Service platform through which client companies can use the various services and AI models. Moveworks should provide service APIs end point through SaaS platform. Moveworks should provide reporting dashboards through SaaS platform. Moveworks should consider data security to expose only needed information to employees depending on their roles. 
 
-* With Software-as-a-Service platform, Moveworks can expand its customers reach and cater to various business segments. With API endpoints availability on SAS platform, Moveworks will cater customers with data for dynamic reporting. This will help customers to perform further analysis of service request trends in that company. In terms of data security, Moveworks should consider labelling/data classification - to restrict exposing confidential information to end user.
+* With Software-as-a-Service platform, Moveworks can expand its customers reach and cater to various business segments. With API endpoints availability on SaaS platform, Moveworks will cater customers with data for dynamic reporting. This will help customers to perform further analysis of service request trends in that company. In terms of data security, Moveworks should consider labelling/data classification - to restrict exposing confidential information to end user.
 
 * SaaS platform can be built using Google cloud or Azure cloud technologies.
 * Moveworks can use Google or Azure cloud technologies for SaaS platform. 
@@ -79,14 +87,14 @@
 - BCDR service of cloud service providers can help to mitigate service disruptions.
 
 ## References
--	[Moveworks][1]
+-	[Moveworks Official Website][1]
 -	[Moveworks - Wikipedia][2]
--	[prnewswire.com][3]
--	[Techcrunch][4]
--	[Basic writing and formatting syntax][5]
+-	[Moveworks raises $200 million - PR Newswire][3]
+-	[Moveworks snags $75M Series B - TechCrunch][4]
+-	[Basic writing and formatting syntax on GitHub][5]
 
-[1]: http://www.moveworks.com "Moveworks"
+[1]: http://www.moveworks.com "Moveworks Official Website"
 [2]: https://en.wikipedia.org/wiki/Moveworks "Moveworks - Wikipedia"
-[3]: https://www.prnewswire.com/news-releases/moveworks-raises-200-million-in-series-c-funding-to-support-work-from-anywhere-with-ai-301323114.html  "prnewswire.com"
-[4]: https://techcrunch.com/2019/11/14/moveworks-snags-75m-series-b-to-resolve-help-desk-tickets-with-ai/  "Techcrunch"
-[5]: https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax "Basic writing and formatting syntax"
+[3]: https://www.prnewswire.com/news-releases/moveworks-raises-200-million-in-series-c-funding-to-support-work-from-anywhere-with-ai-301323114.html "Moveworks raises $200 million - PR Newswire"
+[4]: https://techcrunch.com/2019/11/14/moveworks-snags-75m-series-b-to-resolve-help-desk-tickets-with-ai/ "Moveworks snags $75M Series B - TechCrunch"
+[5]: https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax "Basic writing and formatting syntax on GitHub"
